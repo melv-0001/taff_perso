@@ -1,0 +1,26 @@
+*{
+    text-align: center;
+    background-image: url('water.webp');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    color: aliceblue;
+    justify-content: center;
+    
+    
+}
+.first{
+    text-transform:uppercase;
+    margin-top: 40vh;
+}
+.btn{
+    background-color: rgb(203, 203, 27);
+    border-radius: 10px;
+    padding:20px,20px,20px,20px ;
+    border-color: unset;
+    cursor: pointer;
+}
+.btn:hover{
+    color: aquamarine;
+    text-transform: capitalize;
+}
